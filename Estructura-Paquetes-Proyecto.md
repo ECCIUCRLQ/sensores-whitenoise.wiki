@@ -5,7 +5,7 @@
 | RANDOM ID | 1 Byte |
 | DATE | 4 Bytes | 
 | SENSOR ID | 4 Bytes | 
-| TYPE | 2 Bytes | 
+| TYPE | 1 Bytes | 
 | DATA| 4 Bytes | 
 
 # Paquete de confirmación de recepción B.U.E.Y.
